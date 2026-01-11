@@ -1,0 +1,3 @@
+track_id,surah,reciter,path
+1,Al-Fatiha,Reciter01,data/reference/reciter_01/Surah_001.wav
+2,Al-Baqara,Reciter01,data/reference/reciter_01/Surah_002.wav
